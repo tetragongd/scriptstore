@@ -1,0 +1,1 @@
+sudo curl -L -o /usr/local/bin/lintet && sudo chmod +x /usr/local/bin/lintet
